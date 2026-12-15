@@ -860,5 +860,9 @@
       ],
       "conclusion": "L'évaluation empirique de l'INCELLDERM Radiansome 100 au Chili démontre une forte acceptation technique du système de livraison microfluidizer, notamment en termes de vitesse d'absorption et de texture non grasse dans les climats humides. Cependant, la pénétration du marché est entravée par un déficit de confiance important concernant l'efficacité clinique et l'alignement de la valeur du prix. Avec un NPS de -10,0 et presque tous les répondants citant l'« Incertitude sur l'Efficacité » comme obstacle, le récit de marketing actuel ne parvient pas à combler adéquatement l'écart entre la sécurité botanique et la puissance anti-âge prouvée. Les recommandations stratégiques incluent l'amélioration de la visibilité clinique locale, l'ajustement de la communication autour du délai de résultats de 8 à 14 jours et le ciblage des cliniques esthétiques B2B pour tirer parti de leurs scores de satisfaction plus élevés (3,68) comme canaux de recommandation. Combler ces écarts réglementaires et perceptuels est impératif pour transformer l'intérêt passif en plaidoyer actif dans le paysage compétitif de la dermocosmétique chilienne."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
